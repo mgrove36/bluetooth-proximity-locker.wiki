@@ -1,4 +1,3 @@
-# Installation
 *Bluetooth Proximity Locking only runs on Linux.*
 To install it, please run the following commands:
 
